@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #111;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+.timer-container {
+  text-align: center;
+  background: #1e1e1e;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+#timer {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+#timer div {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 80px;
+}
+
+#timer span {
+  font-size: 2rem;
+  font-weight: bold;
+  display: block;
+}
+
+#timer p {
+  margin: 5px 0 0;
+  font-size: 1rem;
+  color: #aaa;
+}
